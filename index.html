@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The FDE Field Manual — India & Worldwide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F2EDE2;--paper-deep:#EAE3D2;--paper-warm:#F7F2E8;--ink:#1A1814;--ink-soft:#4B4639;--ink-faded:#8C8675;--rust:#B23A1B;--rust-deep:#8A2C13;--indigo:#1B3F5E;--rule:#C9C0AC;--done:#5B7A3A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'Geist',sans-serif;line-height:1.55;min-height:100vh;background-image:radial-gradient(ellipse at 20% 0%,rgba(178,58,27,.04) 0%,transparent 50%),radial-gradient(ellipse at 80% 100%,rgba(27,63,94,.03) 0%,transparent 50%)}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.09 0 0 0 0 0.07 0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+.wrap{max-width:980px;margin:0 auto;padding:64px 32px 120px;position:relative;z-index:2}
+.masthead{border-bottom:1px solid var(--ink);padding-bottom:28px;margin-bottom:48px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:32px}
+.label{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--ink-soft);margin-bottom:14px;display:block}
+.title{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(38px,5.5vw,64px);line-height:.95;letter-spacing:-.02em;font-variation-settings:'opsz' 144}
+.title em{font-style:italic;font-weight:300;color:var(--rust)}
+.masthead-meta{font-family:'JetBrains Mono',monospace;font-size:11px;text-align:right;color:var(--ink-soft);line-height:1.7}
+.masthead-meta span{display:block}.masthead-meta b{color:var(--ink);font-weight:500}
+.subtitle{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:22px;line-height:1.4;color:var(--ink-soft);max-width:720px;margin-bottom:56px}
+.subtitle b{color:var(--ink);font-style:normal;font-weight:500}
+.progress-strip{background:var(--paper-deep);border:1px solid var(--rule);padding:24px 28px;margin-bottom:64px;display:grid;grid-template-columns:repeat(4,1fr) 1.5fr;gap:24px;align-items:center}
+.stat-num{font-family:'Fraunces',serif;font-weight:400;font-size:36px;line-height:1;letter-spacing:-.02em}
+.stat-num .of{color:var(--ink-faded);font-size:20px}
+.stat-label{font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:var(--ink-soft);margin-top:4px}
+.bar-wrap{height:6px;background:var(--paper);border:1px solid var(--rule);position:relative;overflow:hidden}
+.bar-fill{position:absolute;inset:0;background:var(--rust);transform-origin:left;transform:scaleX(0);transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.bar-label{font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:var(--ink-soft);margin-bottom:8px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--ink);padding-bottom:12px;margin-bottom:32px}
+.section-head h2{font-family:'Fraunces',serif;font-weight:400;font-size:28px;letter-spacing:-.01em}
+.section-head .num{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-faded);text-transform:uppercase;letter-spacing:.15em}
+.market{margin-bottom:88px}
+.market-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:32px}
+.market-card{background:var(--paper-warm);border:1px solid var(--rule);padding:28px}
+.market-card.india{border-left:3px solid var(--rust)}
+.market-card.global{border-left:3px solid var(--indigo)}
+.market-card h3{font-family:'Fraunces',serif;font-weight:400;font-size:22px;margin-bottom:8px}
+.market-card .range{font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--ink-soft);margin-bottom:16px}
+.market-card .range b{color:var(--ink);font-weight:600}
+.market-card p{font-size:14px;color:var(--ink-soft);margin-bottom:12px;line-height:1.55}
+.market-card p strong{color:var(--ink)}
+.market-stat{display:grid;grid-template-columns:1fr auto;padding:8px 0;border-bottom:1px dashed var(--rule);font-size:13px}
+.market-stat:last-of-type{border-bottom:none}
+.market-stat .k{color:var(--ink-soft)}
+.market-stat .v{font-family:'JetBrains Mono',monospace;color:var(--ink);font-weight:500}
+.companies{margin-bottom:96px}
+.co-tabs{display:flex;gap:4px;margin-bottom:24px;border-bottom:1px solid var(--rule)}
+.co-tab{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.12em;background:transparent;border:0;color:var(--ink-faded);padding:10px 16px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px;transition:all .2s}
+.co-tab:hover{color:var(--ink)}.co-tab.active{color:var(--rust);border-bottom-color:var(--rust)}
+.co-panel{display:none}
+.co-panel.active{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.co{background:var(--paper);padding:18px 20px}
+.co-name{font-family:'Fraunces',serif;font-size:17px;font-weight:500;letter-spacing:-.01em;margin-bottom:4px}
+.co-tag{font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--rust);margin-bottom:8px}
+.co-note{font-size:13px;color:var(--ink-soft);line-height:1.45}
+.co a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--ink-faded);font-family:'JetBrains Mono',monospace;font-size:11px;margin-top:8px;display:inline-block}
+.co a:hover{color:var(--rust);border-color:var(--rust)}
+.visa{background:var(--ink);color:var(--paper);padding:36px 40px;margin-top:32px}
+.visa h3{font-family:'Fraunces',serif;font-weight:400;font-size:22px;margin-bottom:16px}
+.visa-row{display:grid;grid-template-columns:80px 1fr;gap:16px;padding:12px 0;border-top:1px solid #3a342a;font-size:14px;line-height:1.5}
+.visa-row b{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#E8A857;font-weight:500}
+.visa-row p{color:#D6CFC0}
+.gaps{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.gap{background:var(--paper);padding:22px}
+.gap-num{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--rust);margin-bottom:8px;letter-spacing:.1em}
+.gap-text{font-size:14px;line-height:1.45}.gap-text b{font-weight:600}
+.phase-nav{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--ink);margin-bottom:56px;padding:14px 0;display:flex;gap:4px;overflow-x:auto;backdrop-filter:blur(8px);background:rgba(242,237,226,.92)}
+.phase-nav a{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;color:var(--ink-soft);padding:8px 14px;border:1px solid transparent;white-space:nowrap;transition:all .2s}
+.phase-nav a:hover{color:var(--ink);border-color:var(--rule)}
+.phase-nav .phase-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ink-faded);margin-right:8px;transition:background .3s}
+.phase-nav a.complete .phase-dot{background:var(--done)}
+.phase-nav a.active{color:var(--ink)}
+.phase-nav a.active .phase-dot{background:var(--rust)}
+.phase{margin-bottom:80px;scroll-margin-top:80px}
+.phase-head{margin-bottom:32px;padding-bottom:16px;border-bottom:1px solid var(--ink)}
+.phase-num{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.18em;color:var(--rust);margin-bottom:8px}
+.phase-title{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(28px,4vw,40px);letter-spacing:-.02em;line-height:1.05;margin-bottom:12px}
+.phase-theme{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:18px;color:var(--ink-soft);max-width:640px}
+.phase-stats{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-faded);margin-top:12px;letter-spacing:.05em}
+.phase-stats b{color:var(--done);font-weight:700}
+.week{margin-bottom:32px;display:grid;grid-template-columns:80px 1fr;gap:24px;align-items:start}
+.week-meta{position:sticky;top:72px;align-self:start}
+.week-num{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--ink-faded)}
+.week-num b{display:block;font-family:'Fraunces',serif;font-size:32px;font-weight:400;color:var(--ink);line-height:1;margin-top:4px}
+.week-title{font-family:'Fraunces',serif;font-weight:400;font-size:22px;margin-bottom:16px;letter-spacing:-.01em}
+.tasks{list-style:none}
+.task{display:grid;grid-template-columns:24px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--rule);align-items:start;cursor:pointer;transition:opacity .3s}
+.task:last-child{border-bottom:1px solid var(--rule)}
+.task.done{opacity:.42}
+.task.done .task-text{text-decoration:line-through;text-decoration-thickness:1px;text-decoration-color:var(--ink-soft)}
+.checkbox{width:18px;height:18px;border:1.5px solid var(--ink);margin-top:3px;cursor:pointer;position:relative;transition:all .2s;background:var(--paper);flex-shrink:0}
+.checkbox:hover{background:var(--paper-deep)}
+.task.done .checkbox,.as-card.done .checkbox{background:var(--done);border-color:var(--done)}
+.task.done .checkbox::after,.as-card.done .checkbox::after{content:'';position:absolute;left:4px;top:1px;width:5px;height:10px;border:solid var(--paper);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.task-kind{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:9px;text-transform:uppercase;letter-spacing:.12em;padding:2px 6px;margin-right:8px;border:1px solid var(--rule);color:var(--ink-soft);vertical-align:1px}
+.task-kind.read{color:var(--indigo);border-color:var(--indigo)}
+.task-kind.course{color:var(--rust);border-color:var(--rust)}
+.task-kind.build{color:var(--done);border-color:var(--done)}
+.task-kind.do{color:var(--ink);border-color:var(--ink)}
+.task-text{font-size:15px;color:var(--ink);line-height:1.5}
+.task-links{margin-top:6px;display:flex;flex-wrap:wrap;gap:16px}
+.task-link{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--rust);text-decoration:none;border-bottom:1px dotted var(--rust);padding-bottom:1px;transition:all .2s}
+.task-link::before{content:'→ '}
+.task-link:hover{color:var(--rust-deep);border-bottom-style:solid}
+.deliverable{margin-top:28px;background:var(--ink);color:var(--paper);padding:22px 26px}
+.deliverable .label{color:var(--paper-deep)}
+.deliverable-text{font-family:'Fraunces',serif;font-weight:300;font-size:17px;line-height:1.45}
+.deliverable-text b{font-weight:500;font-style:italic;color:#E8A857}
+.phase-end{margin-top:36px;border-top:3px solid var(--ink);padding-top:32px}
+.phase-end-header{font-family:'Fraunces',serif;font-weight:400;font-size:26px;letter-spacing:-.01em;margin-bottom:6px}
+.phase-end-header em{font-style:italic;color:var(--rust)}
+.phase-end-sub{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-faded);text-transform:uppercase;letter-spacing:.15em;margin-bottom:24px}
+.quiz{background:var(--paper-warm);border:1px solid var(--ink);padding:28px;margin-bottom:32px}
+.quiz-title{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;gap:16px}
+.quiz-title h4{font-family:'Fraunces',serif;font-weight:400;font-size:20px}
+.quiz-score{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-soft);white-space:nowrap}
+.quiz-score b{color:var(--ink)}
+.quiz-intro{font-size:14px;color:var(--ink-soft);margin-bottom:20px;padding-bottom:16px;border-bottom:1px dashed var(--rule)}
+.qa-list{display:grid;gap:20px}
+.qa{border:1px solid var(--rule);padding:18px;background:var(--paper)}
+.qa-q{font-family:'Fraunces',serif;font-weight:400;font-size:16px;margin-bottom:14px;line-height:1.4}
+.qa-q .qnum{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--rust);margin-right:8px}
+.qa-options{display:grid;gap:8px}
+.qa-opt{border:1px solid var(--rule);background:var(--paper-warm);padding:11px 14px;font-size:14px;cursor:pointer;text-align:left;font-family:'Geist',sans-serif;color:var(--ink);transition:all .15s;display:grid;grid-template-columns:20px 1fr;gap:12px;align-items:center}
+.qa-opt:hover:not(:disabled){border-color:var(--ink);background:var(--paper-deep)}
+.qa-opt-letter{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--ink-soft);font-weight:500}
+.qa-opt.correct{background:#E5EBD5;border-color:var(--done);color:var(--done)}
+.qa-opt.correct .qa-opt-letter{color:var(--done)}
+.qa-opt.wrong{background:#F2DDD5;border-color:var(--rust);color:var(--rust-deep)}
+.qa-opt.wrong .qa-opt-letter{color:var(--rust)}
+.qa-opt:disabled{cursor:default}
+.qa-explain{margin-top:12px;padding:12px 14px;background:var(--paper-warm);border-left:2px solid var(--rust);font-size:13px;line-height:1.55;color:var(--ink-soft);display:none}
+.qa-explain.show{display:block}
+.qa-explain b{color:var(--ink);font-family:'JetBrains Mono',monospace;font-size:11px}
+.quiz-reset{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.1em;background:transparent;border:1px solid var(--rule);color:var(--ink-soft);padding:6px 12px;cursor:pointer;margin-top:18px}
+.quiz-reset:hover{color:var(--ink);border-color:var(--ink)}
+.assignments{margin-bottom:32px}
+.as-card{border:1px solid var(--rule);border-left:3px solid var(--indigo);background:var(--paper);padding:22px 24px;margin-bottom:14px;display:grid;grid-template-columns:28px 1fr;gap:16px;align-items:start;cursor:pointer;transition:opacity .3s}
+.as-card.done{opacity:.45}
+.as-card.done .as-title{text-decoration:line-through;text-decoration-thickness:1px}
+.as-tag{font-family:'JetBrains Mono',monospace;font-size:9px;text-transform:uppercase;letter-spacing:.12em;color:var(--indigo);margin-bottom:6px}
+.as-title{font-family:'Fraunces',serif;font-weight:500;font-size:17px;margin-bottom:8px}
+.as-desc{font-size:14px;color:var(--ink-soft);line-height:1.55}
+.as-desc strong{color:var(--ink)}
+.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:16px}
+.pj-card{border:1px solid var(--ink);background:var(--paper);padding:26px;position:relative;cursor:pointer;transition:all .2s}
+.pj-card:hover{background:var(--paper-warm)}
+.pj-card::before{content:'';position:absolute;top:-1px;left:-1px;width:32px;height:32px;border-top:3px solid var(--rust);border-left:3px solid var(--rust)}
+.pj-card.done{opacity:.55}
+.pj-card.done .pj-title{text-decoration:line-through;text-decoration-thickness:1px}
+.pj-tag{font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:var(--rust);margin-bottom:12px}
+.pj-title{font-family:'Fraunces',serif;font-weight:500;font-size:20px;margin-bottom:10px;line-height:1.2}
+.pj-title em{font-style:italic}
+.pj-desc{font-size:14px;color:var(--ink-soft);line-height:1.55;margin-bottom:14px}
+.pj-why{font-family:'Fraunces',serif;font-style:italic;font-weight:300;font-size:13px;color:var(--ink);line-height:1.5;padding-top:12px;border-top:1px dashed var(--rule)}
+.pj-why b{font-style:normal;font-weight:500;color:var(--rust)}
+.pj-check{position:absolute;top:20px;right:20px;width:18px;height:18px;border:1.5px solid var(--ink);background:var(--paper)}
+.pj-card.done .pj-check{background:var(--done);border-color:var(--done)}
+.pj-card.done .pj-check::after{content:'';position:absolute;left:4px;top:1px;width:5px;height:10px;border:solid var(--paper);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.capstone{background:linear-gradient(135deg,var(--paper-deep) 0%,var(--paper) 100%);border:1px solid var(--ink);padding:48px;margin:96px 0;position:relative}
+.capstone::before{content:'';position:absolute;top:-1px;left:-1px;width:60px;height:60px;border-top:4px solid var(--rust);border-left:4px solid var(--rust)}
+.capstone::after{content:'';position:absolute;bottom:-1px;right:-1px;width:60px;height:60px;border-bottom:4px solid var(--rust);border-right:4px solid var(--rust)}
+.capstone .label{color:var(--rust);margin-bottom:18px}
+.capstone h2{font-family:'Fraunces',serif;font-weight:400;font-size:36px;letter-spacing:-.02em;line-height:1.05;margin-bottom:18px}
+.capstone h2 em{font-style:italic}
+.capstone p{color:var(--ink-soft);margin-bottom:14px;font-size:15px;max-width:700px}
+.capstone p strong{color:var(--ink)}
+.resources{margin-top:96px}
+.res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px}
+.res-col h3{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--rust);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+.res-col ul{list-style:none}.res-col li{margin-bottom:8px;font-size:14px}
+.res-col a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink-faded);padding-bottom:1px;transition:all .2s}
+.res-col a:hover{border-color:var(--rust);color:var(--rust)}
+.res-col .note{color:var(--ink-faded);font-size:12px;font-style:italic}
+.footer{margin-top:96px;padding-top:32px;border-top:1px solid var(--ink);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer .label{margin-bottom:0}
+.footer-actions{display:flex;gap:10px}
+.btn{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.1em;background:transparent;border:1px solid var(--ink);color:var(--ink);padding:10px 18px;cursor:pointer;transition:all .2s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.danger{border-color:var(--rust);color:var(--rust)}
+.btn.danger:hover{background:var(--rust);color:var(--paper)}
+@media (max-width:720px){
+.wrap{padding:32px 18px 80px}.masthead{grid-template-columns:1fr}.masthead-meta{text-align:left}
+.progress-strip{grid-template-columns:1fr 1fr}.progress-strip>div:last-child{grid-column:1/-1}
+.market-grid{grid-template-columns:1fr}.projects-grid{grid-template-columns:1fr}
+.week{grid-template-columns:1fr;gap:12px}.week-meta{position:static}
+.week-num{display:flex;align-items:baseline;gap:12px}.week-num b{font-size:24px;margin-top:0}
+.capstone{padding:28px 22px}.visa{padding:24px 22px}.visa-row{grid-template-columns:1fr;gap:4px}
+}
+.fade-in{opacity:0;transform:translateY(10px);animation:fadeIn .6s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes fadeIn{to{opacity:1;transform:translateY(0)}}
+.fade-in:nth-child(1){animation-delay:.05s}
+.fade-in:nth-child(2){animation-delay:.15s}
+.fade-in:nth-child(3){animation-delay:.25s}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead fade-in">
+<div>
+<span class="label">The Field Manual № 001 / Ridhhi Vyas</span>
+<h1 class="title">Forward-Deployed<br>AI Engineer<em> — India &amp; worldwide.</em></h1>
+</div>
+<div class="masthead-meta">
+<span>India band <b>₹50–60 LPA</b></span>
+<span>Global band <b>$130–200K TC</b></span>
+<span>Effort <b>12–15 hr / week</b></span>
+<span>Last visit <b id="last-visit">—</b></span>
+</div>
+</header>
+
+<p class="subtitle fade-in">The complete 16-week playbook to go from <b>"shipped a RAG agent at Whatfix"</b> to <b>top-1% FDE candidate</b> at Databricks, Glean, Decagon, Anthropic, Salesforce Agentforce, Sarvam, Zamp — anywhere in the world.</p>
+
+<div class="progress-strip fade-in">
+<div><div class="stat-num" id="done-count">0<span class="of">/0</span></div><div class="stat-label">Tasks</div></div>
+<div><div class="stat-num" id="quiz-count">0<span class="of">/0</span></div><div class="stat-label">Quiz Correct</div></div>
+<div><div class="stat-num" id="proj-count">0<span class="of">/0</span></div><div class="stat-label">Projects</div></div>
+<div><div class="stat-num" id="pct">0<span class="of">%</span></div><div class="stat-label">Overall</div></div>
+<div><div class="bar-label">Overall Progress</div><div class="bar-wrap"><div class="bar-fill" id="bar"></div></div></div>
+</div>
+
+<section class="market">
+<div class="section-head"><h2>The Two Markets</h2><span class="num">§ 00 / Geography</span></div>
+<div class="market-grid">
+<div class="market-card india">
+<span class="label">India market</span>
+<h3>Bangalore, Hyderabad, remote-India</h3>
+<div class="range">Mid-level (3–5 yrs) <b>₹40–75 LPA</b> &nbsp;·&nbsp; Senior <b>₹75 LPA – 1.2 Cr</b></div>
+<p>India's FDE market matured in 2025–26. <strong>GCCs of US AI companies (Databricks, Salesforce, Adobe) pay best</strong> for the salary band. Indian AI-first startups (Sarvam, Krutrim, Zamp) offer founding-level scope. Cycles are fast — typically 3 weeks from application to offer.</p>
+<div class="market-stat"><span class="k">Top-paying segment</span><span class="v">US GCCs</span></div>
+<div class="market-stat"><span class="k">Fastest hiring</span><span class="v">AI-first startups</span></div>
+<div class="market-stat"><span class="k">Best leverage</span><span class="v">Referral + portfolio</span></div>
+<div class="market-stat"><span class="k">Typical process</span><span class="v">3–4 rounds, ~3 wks</span></div>
+</div>
+<div class="market-card global">
+<span class="label">Global market</span>
+<h3>US, UK, Singapore — remote or relocate</h3>
+<div class="range">Mid-level <b>$130–180K base</b> + equity &nbsp;·&nbsp; Senior <b>$200–350K TC</b></div>
+<p>The 2026 global FDE market has bifurcated. <strong>Frontier labs &amp; AI infra companies hire FDEs as 0-to-1 product builders</strong>. Many roles are remote-friendly to India — OpenAI's "AI Deployment Engineer, India - Remote" is a live example. Portfolio matters more than resume.</p>
+<div class="market-stat"><span class="k">Top-paying</span><span class="v">Palantir / frontier labs</span></div>
+<div class="market-stat"><span class="k">India-remote friendly</span><span class="v">Vercel, Modal, OpenAI</span></div>
+<div class="market-stat"><span class="k">Best leverage</span><span class="v">GitHub + public artifacts</span></div>
+<div class="market-stat"><span class="k">Typical process</span><span class="v">5–7 rounds, ~6 wks</span></div>
+</div>
+</div>
+<div class="visa">
+<h3>Relocation paths — if you want out</h3>
+<div class="visa-row"><b>USA</b><p>H-1B (lottery, employer-sponsored) — Palantir, Databricks, Snowflake, Salesforce sponsor regularly. O-1 (extraordinary ability) bypasses the lottery — viable with public artifacts + speaking history.</p></div>
+<div class="visa-row"><b>UK</b><p>Global Talent Visa (no employer needed; Tech Nation endorsement). Skilled Worker (sponsor). Many YC AI startups, OpenAI London, Anthropic London sponsor.</p></div>
+<div class="visa-row"><b>Canada</b><p>Express Entry (skilled). Global Talent Stream — 2-week processing for tech roles at sponsoring employers.</p></div>
+<div class="visa-row"><b>Singapore</b><p>Tech.Pass (self-sponsored for senior) or Employment Pass. Many AI startups have APAC HQs here.</p></div>
+<div class="visa-row"><b>Remote</b><p>No visa needed — OpenAI, Vercel, Modal, LangChain, GitHub, Anthropic (some roles), many YC AI startups hire from India remote. US contract, Indian cost of living = strong arbitrage.</p></div>
+</div>
+</section>
+
+<section class="companies">
+<div class="section-head"><h2>Target Companies</h2><span class="num">§ 01 / The Hit-List</span></div>
+<div class="co-tabs">
+<button class="co-tab active" data-tab="india">India / GCCs (15)</button>
+<button class="co-tab" data-tab="global">Global / Remote-Friendly (15)</button>
+</div>
+<div class="co-panel active" id="co-india"></div>
+<div class="co-panel" id="co-global"></div>
+</section>
+
+<section class="market">
+<div class="section-head"><h2>The Seven Gaps</h2><span class="num">§ 02 / Diagnostic</span></div>
+<div class="gaps" id="gaps"></div>
+</section>
+
+<nav class="phase-nav" id="phase-nav"></nav>
+<main id="phases"></main>
+
+<section class="capstone">
+<span class="label">Capstone — Runs Parallel from Week 8</span>
+<h2>Sentry-for-LLM-Agents<em> — open source.</em></h2>
+<p>Take your Whatfix diagnostic agent and rebuild a <strong>sanitized, generic, public version</strong>. Ingest LangSmith / Braintrust production traces. Cluster failures via embeddings. Generate root-cause hypotheses with citations. Deploy a public demo on Modal or Vercel. Ship evals proving diagnostic accuracy.</p>
+<p>If this lands on HN or Twitter, the recruiting inbound alone is worth more than any course in this plan. <strong>One serious public artifact &gt; ten polished resume bullets.</strong></p>
+</section>
+
+<section class="resources">
+<div class="section-head"><h2>Resource Cabinet</h2><span class="num">§ 99 / Reference</span></div>
+<div class="res-grid">
+<div class="res-col"><h3>Books</h3><ul>
+<li><a href="https://www.oreilly.com/library/view/ai-engineering/9781098166298/" target="_blank" rel="noopener">AI Engineering — Chip Huyen</a> <span class="note">single best book</span></li>
+<li><a href="https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/" target="_blank" rel="noopener">Designing ML Systems — Chip Huyen</a></li>
+<li><a href="https://www.amazon.com/Never-Split-Difference-Negotiating-Depended/dp/0062407805" target="_blank" rel="noopener">Never Split the Difference</a></li>
+</ul></div>
+<div class="res-col"><h3>Blogs</h3><ul>
+<li><a href="https://eugeneyan.com/writing/" target="_blank" rel="noopener">Eugene Yan</a></li>
+<li><a href="https://hamel.dev/" target="_blank" rel="noopener">Hamel Husain</a></li>
+<li><a href="https://simonwillison.net/" target="_blank" rel="noopener">Simon Willison</a></li>
+<li><a href="https://www.anthropic.com/engineering" target="_blank" rel="noopener">Anthropic Engineering</a></li>
+<li><a href="https://huyenchip.com/" target="_blank" rel="noopener">Chip Huyen</a></li>
+</ul></div>
+<div class="res-col"><h3>Communities</h3><ul>
+<li><a href="https://www.latent.space/" target="_blank" rel="noopener">Latent Space</a></li>
+<li><a href="https://mlops.community/" target="_blank" rel="noopener">MLOps Community</a></li>
+<li><span class="note">Bangalore AI/ML meetups — in person</span></li>
+</ul></div>
+<div class="res-col"><h3>Job Boards</h3><ul>
+<li><a href="https://fdepulse.com/" target="_blank" rel="noopener">FDE Pulse</a> <span class="note">FDE-specific roles</span></li>
+<li><a href="https://www.fwddeploy.com/jobs" target="_blank" rel="noopener">FwdDeploy</a></li>
+<li><a href="https://www.workatastartup.com/" target="_blank" rel="noopener">Work at a Startup (YC)</a></li>
+<li><a href="https://wellfound.com/jobs" target="_blank" rel="noopener">Wellfound</a></li>
+</ul></div>
+</div>
+</section>
+
+<footer class="footer">
+<span class="label">© Field Manual / Update freely</span>
+<div class="footer-actions">
+<button class="btn" onclick="exportProgress()">Export progress</button>
+<button class="btn danger" onclick="resetProgress()">Reset all</button>
+</div>
+</footer>
+</div>
+
+<script>
+const DATA = {"companies_india":[{"name":"Whatfix","tag":"Your home base","note":"Solutions Engineering org. Internal mobility into AI/agents possible.","url":"https://whatfix.com/careers/"},{"name":"Databricks India","tag":"GCC \u00b7 AI infra","note":"AI Engineer (FDE) roles \u2014 GenAI, RAG, multi-agent. Strong India presence.","url":"https://www.databricks.com/company/careers"},{"name":"Salesforce Agentforce","tag":"GCC \u00b7 agents","note":"Active Agentforce FDE hiring in Bangalore + Hyderabad. RAG, guardrails, deployment.","url":"https://careers.salesforce.com/"},{"name":"Adobe Firefly","tag":"GCC \u00b7 AI products","note":"FDE-style roles around Firefly model deployment for enterprise customers.","url":"https://adobe.com/careers"},{"name":"Sarvam AI","tag":"Indian AI \u00b7 founding","note":"India's frontier-lab. Voice/LLM stack. Founding-level scope.","url":"https://www.sarvam.ai/careers"},{"name":"Krutrim","tag":"Indian AI","note":"Ola's AI arm. LLM platform + applications. Bangalore.","url":"https://www.krutrim.ai/"},{"name":"Zamp.ai","tag":"AI agents \u00b7 Sequoia","note":"AI for Fortune 500 finance ops. Explicit FDE roles. 2\u20135 yrs Python.","url":"https://zamp.ai/"},{"name":"Yellow.ai","tag":"Conversational AI","note":"Customer service AI agents. Bangalore HQ. Established player.","url":"https://yellow.ai/careers/"},{"name":"Hippocratic AI India","tag":"Healthcare AI","note":"US-funded, India office. Patient interaction agents. High-stakes work.","url":"https://www.hippocraticai.com/"},{"name":"Sprinklr","tag":"Enterprise SaaS \u00b7 AI","note":"AI features across CXM stack. Bangalore.","url":"https://www.sprinklr.com/careers/"},{"name":"Freshworks","tag":"SaaS \u00b7 Freddy AI","note":"Customer-facing AI. Chennai + Bangalore.","url":"https://careers.freshworks.com/"},{"name":"Postman","tag":"Dev tools \u00b7 AI features","note":"AI in API tooling. Strong eng culture. Bangalore.","url":"https://www.postman.com/company/careers/"},{"name":"Razorpay AI","tag":"Fintech \u00b7 AI agents","note":"BFSI overlap with your TCS background. Bangalore.","url":"https://razorpay.com/jobs/"},{"name":"ServiceNow Hyderabad","tag":"GCC \u00b7 Now Assist","note":"Agentic AI roadmap. Large engineering presence.","url":"https://careers.servicenow.com/"},{"name":"Atlassian Bangalore","tag":"GCC \u00b7 Rovo agents","note":"Rovo AI roadmap. FDE-adjacent solutions roles.","url":"https://www.atlassian.com/company/careers"}],"companies_global":[{"name":"Anthropic","tag":"Frontier lab \u00b7 \u2605","note":"FDE / Applied AI roles. India office opening. Apply remote too.","url":"https://www.anthropic.com/careers"},{"name":"OpenAI","tag":"Frontier lab \u00b7 India-remote","note":"Verified India-remote AI Deployment Engineer roles.","url":"https://openai.com/careers/"},{"name":"Glean","tag":"Enterprise AI \u00b7 founding FDE","note":"$7.2B Series E. Founding FDE roles. Strong ICP-fit for your background.","url":"https://www.glean.com/careers"},{"name":"Decagon","tag":"AI agents \u00b7 CX","note":"$481M raised. Customer support agents. Direct fit for your work.","url":"https://decagon.ai/careers"},{"name":"Sierra","tag":"AI agents \u00b7 CX \u00b7 \u2605","note":"$10B valuation. Bret Taylor co-founded. Top FDE bar globally.","url":"https://sierra.ai/careers"},{"name":"Palantir","tag":"FDE origin \u00b7 \u2605","note":"Where FDE was invented. Highest pay band. Bangalore office.","url":"https://www.palantir.com/careers/"},{"name":"Databricks (HQ)","tag":"AI infra \u00b7 global","note":"FDE roles globally. India remote possible.","url":"https://www.databricks.com/company/careers"},{"name":"Vercel","tag":"Dev infra \u00b7 AI SDK \u00b7 remote","note":"Hires India-remote. AI SDK team. Strong fit if you do Phase 4 TS work.","url":"https://vercel.com/careers"},{"name":"Modal Labs","tag":"Serverless GPU \u00b7 remote","note":"India-remote friendly. Strong eng culture.","url":"https://modal.com/careers"},{"name":"LangChain","tag":"AI tooling \u00b7 remote","note":"Small team, remote. Your LangGraph work = direct fit.","url":"https://www.langchain.com/careers"},{"name":"Pinecone","tag":"Vector DB \u00b7 remote","note":"Remote-friendly. Solutions Engineer roles.","url":"https://www.pinecone.io/careers/"},{"name":"Harvey","tag":"Legal AI \u00b7 $5B","note":"Vertical AI for law. FDE roles in NY/London.","url":"https://www.harvey.ai/careers"},{"name":"Cohere","tag":"Frontier lab","note":"Toronto-based. Remote sponsorship-friendly.","url":"https://cohere.com/careers"},{"name":"Rippling","tag":"HR tech \u00b7 $200K+ FDE","note":"Verified hiring senior FDEs at $200K+ TC.","url":"https://www.rippling.com/careers"},{"name":"Cursor / Anysphere","tag":"Coding agents \u00b7 \u2605","note":"$29B valuation. Premium hires. Top eng bar.","url":"https://www.cursor.com/careers"}],"gaps":[["01","Production <b>agentic systems</b> \u2014 multi-step, recoverable (LangGraph / CrewAI / Agents SDK)"],["02","<b>LLM evaluations</b> \u2014 proving the agent won't fail in production"],["03","<b>Vector DB</b> production depth \u2014 from 'familiar' to 'expert'"],["04","<b>Fine-tuning</b> \u2014 LoRA, QLoRA, one end-to-end project"],["05","<b>MLOps & observability</b> \u2014 Docker, tracing, guardrails"],["06","<b>MCP & DSPy</b> \u2014 the 2026 must-know primitives"],["07","<b>TypeScript</b> + AI system design"]],"phases":[{"id":"p1","num":"Phase 01","title":"Agentic AI Foundations","theme":"Go from \"I called GPT-4 with retrieval\" to \"I architect production agents.\"","weeks":[{"n":1,"title":"Modern agent architectures","tasks":[{"kind":"read","text":"Chip Huyen, AI Engineering, Ch. 1\u20133","links":[["O'Reilly","https://www.oreilly.com/library/view/ai-engineering/9781098166298/"]]},{"kind":"read","text":"Anthropic \u2014 \"Building effective agents\"","links":[["Read","https://www.anthropic.com/engineering/building-effective-agents"]]},{"kind":"read","text":"Chip Huyen \u2014 \"Agents\" essay","links":[["Read","https://huyenchip.com/2025/01/07/agents.html"]]},{"kind":"course","text":"LangChain Academy \u2014 Intro to LangGraph (free, ~6h)","links":[["Enroll","https://academy.langchain.com/courses/intro-to-langgraph"]]},{"kind":"build","text":"Rewrite your Whatfix agent as a LangGraph state machine with explicit state + retries + human-in-the-loop","links":[]}]},{"n":2,"title":"Multi-agent & tool-use","tasks":[{"kind":"course","text":"DeepLearning.AI \u2014 Multi AI Agent Systems with crewAI","links":[["Free","https://www.deeplearning.ai/courses/multi-ai-agent-systems-with-crewai"]]},{"kind":"course","text":"DeepLearning.AI \u2014 AI Agents in LangGraph","links":[["Free","https://www.deeplearning.ai/courses/ai-agents-in-langgraph"]]},{"kind":"read","text":"Skim ReAct + Reflexion papers (intuition only)","links":[["ReAct","https://arxiv.org/abs/2210.03629"],["Reflexion","https://arxiv.org/abs/2303.11366"]]},{"kind":"build","text":"Extend Week-1 agent \u2192 3 agents: Investigator, Hypothesizer, Verifier","links":[]}]},{"n":3,"title":"Retrieval done properly","tasks":[{"kind":"read","text":"Eugene Yan \u2014 Patterns for LLM-based Systems","links":[["Read","https://eugeneyan.com/writing/llm-patterns/"]]},{"kind":"read","text":"Applied LLMs \u2014 \"What we learned\"","links":[["Read","https://applied-llms.org/"]]},{"kind":"course","text":"DeepLearning.AI \u2014 Building & Evaluating Advanced RAG","links":[["Free","https://www.deeplearning.ai/courses/building-evaluating-advanced-rag/"]]},{"kind":"build","text":"Upgrade RAG to hybrid search + reranker. Measure precision@5 before/after.","links":[]}]},{"n":4,"title":"Vector DBs in production","tasks":[{"kind":"do","text":"Pinecone Learning Center \u2014 namespaces, hybrid search","links":[["Learn","https://www.pinecone.io/learn/"]]},{"kind":"do","text":"Set up pgvector \u2014 know when to prefer it over dedicated VDB","links":[["pgvector","https://github.com/pgvector/pgvector"]]},{"kind":"build","text":"Migrate retrieval to Pinecone AND pgvector. Write 1-page comparison.","links":[]}]}],"deliverable":"<b>Diagnostic Agent v2</b> \u2014 multi-agent, LangGraph, hybrid retrieval, on GitHub with a clean README. <em>This goes on your resume.</em>","quiz_intro":"Tests intuition for when to use frameworks, retrieval choices, and the FDE mindset on agent failures.","quiz":[{"q":"Your product team wants LangGraph. Your eng team wants raw Python. Right call?","options":["LangGraph \u2014 frameworks reduce bugs","Raw Python \u2014 always avoid abstractions","Start simple Python; add LangGraph only when you specifically need state/persistence/HITL","Pick the more popular one"],"correct":2,"explain":"Anthropic's <b>\"Building Effective Agents\"</b> says exactly this. Premature framework adoption adds debugging surface area. Reach for LangGraph when you genuinely need its primitives \u2014 not by default."},{"q":"Your RAG accuracy is poor. Highest-ROI fix first?","options":["Switch to a larger LLM","Improve retrieval (reranking, hybrid search)","Fine-tune the LLM","Add more documents to the corpus"],"correct":1,"explain":"Garbage in, garbage out. <b>Retrieval quality bottlenecks generation.</b> A cross-encoder reranker typically gives 15\u201330% precision lift before any model change."},{"q":"Pgvector vs Pinecone for a small team. Strongest tipping factor for pgvector?","options":["Pgvector is faster","Better metadata filtering","Team already runs Postgres in prod","Pinecone costs more"],"correct":2,"explain":"<b>Operational simplicity</b> wins for small teams. One less service to operate. Pgvector is usually fine up to ~1M vectors."},{"q":"Why does LangGraph's explicit state matter (vs chained functions)?","options":["Faster execution","You can pause, inspect, resume \u2014 critical for debugging + human-in-the-loop","Easier to write","Uses less memory"],"correct":1,"explain":"<b>Checkpointability.</b> Stateless function chains can't be paused mid-execution. State machines enable replay, human review, and partial retries."},{"q":"Customer reports \"agent broke\" \u2014 turns out it was a poorly worded user query. Right framing?","options":["Tell customer to train users better","Add guardrail to reject bad queries","Treat as system failure \u2014 robust agents handle ambiguity gracefully","Tighten the prompt"],"correct":2,"explain":"This is the <b>FDE mindset</b>. \"User error\" is rarely the root cause in production AI. The system should degrade gracefully \u2014 clarifying questions, fallback, escalation."},{"q":"Hybrid search combines:","options":["Two different LLMs","Sparse retrieval (BM25) + dense retrieval (embeddings)","Online + offline indexes","RAG + fine-tuning"],"correct":1,"explain":"BM25 catches exact-match keywords (acronyms, rare names) that embeddings miss. Embeddings catch semantic similarity BM25 misses. <b>Reciprocal rank fusion</b> combines them."}],"assignments":[{"title":"Architectural shootout","desc":"Write a 1-pager comparing <strong>LangGraph vs CrewAI vs OpenAI Agents SDK</strong> for your 3-agent debugging system. Cover control-flow primitives, state, observability, learning curve, lock-in. Recommend one \u2014 defend it."},{"title":"Retrieval audit","desc":"Take your Whatfix-style RAG agent. Build a 50-query test set. Measure baseline precision@5. Implement hybrid search + reranker. Re-measure. <strong>Write up the delta with numbers.</strong>"},{"title":"Vector DB tradeoff memo","desc":"Pick a realistic customer scenario with constraints. Recommend <strong>Pinecone vs pgvector vs Weaviate</strong> in 500 words. This is a real FDE deliverable."}],"projects":[{"title":"Triage Pal","desc":"Multi-agent customer support triage. Three agents: Classifier, Resolver, Escalator. LangGraph-orchestrated. Public GitHub + 2-min Loom demo. Eval set of 100 labeled tickets.","why":"<b>What it proves:</b> you can architect production-grade multi-agent systems beyond your day job."},{"title":"Diagnostic Agent v2","desc":"Sanitized rewrite of your Whatfix work. LangGraph state machine, hybrid retrieval, Pinecone backend, deployed on Modal or Vercel. Clean README with architecture diagram.","why":"<b>What it proves:</b> portfolio centerpiece. Lead every FDE conversation with this project."}]},{"id":"p2","num":"Phase 02","title":"Production AI Engineering","theme":"Go from \"it works on my machine\" to \"I can prove it's safe and measure when it isn't.\"","weeks":[{"n":5,"title":"LLM evaluations \u2014 the #1 gap","tasks":[{"kind":"course","text":"Hamel Husain & Shreya Shankar \u2014 AI Evals For Engineers & PMs","links":[["Maven","https://maven.com/parlance-labs/evals"]]},{"kind":"read","text":"Hamel's evals FAQ + Field Guide","links":[["FAQ","https://hamel.dev/blog/posts/evals-faq/"],["Field Guide","https://hamel.dev/blog/posts/field-guide/"]]},{"kind":"do","text":"Set up LangSmith free tier on Diagnostic Agent v2","links":[["LangSmith","https://www.langchain.com/langsmith"]]},{"kind":"build","text":"Eval harness: \u226550 labeled cases, per-step pass rate, LLM-as-judge with calibration","links":[]}]},{"n":6,"title":"Observability & guardrails","tasks":[{"kind":"read","text":"LangSmith docs \u2014 LLM observability","links":[["Docs","https://docs.smith.langchain.com/"]]},{"kind":"read","text":"Guardrails-AI + NeMo Guardrails","links":[["Guardrails-AI","https://www.guardrailsai.com/docs"],["NeMo","https://github.com/NVIDIA/NeMo-Guardrails"]]},{"kind":"do","text":"OpenTelemetry for LLMs \u2014 bridging from your OTel knowledge","links":[["OTel GenAI","https://opentelemetry.io/docs/specs/semconv/gen-ai/"]]},{"kind":"build","text":"Instrument agent end-to-end. Alerts for latency, retrieval relevance, schema failures.","links":[]}]},{"n":7,"title":"DSPy + MCP \u2014 the 2026 primitives","tasks":[{"kind":"course","text":"DSPy tutorial \u2014 build one signature-based pipeline","links":[["DSPy","https://dspy.ai/"],["GitHub","https://github.com/stanfordnlp/dspy"]]},{"kind":"read","text":"Anthropic MCP spec + quickstart","links":[["MCP","https://modelcontextprotocol.io/"]]},{"kind":"build","text":"Wrap part of your agent as an MCP server. Any Claude/Cursor user can attach it.","links":[]},{"kind":"do","text":"Run Anthropic Cookbook MCP examples","links":[["Cookbook","https://github.com/anthropics/anthropic-cookbook"]]}]},{"n":8,"title":"Fine-tuning fundamentals","tasks":[{"kind":"course","text":"HuggingFace NLP Course, Ch. 7 (Fine-tuning)","links":[["Free","https://huggingface.co/learn/nlp-course/chapter7"]]},{"kind":"read","text":"PEFT docs + LoRA paper","links":[["PEFT","https://huggingface.co/docs/peft"],["LoRA","https://arxiv.org/abs/2106.09685"]]},{"kind":"build","text":"QLoRA-finetune Llama 3.2 3B or Qwen 2.5 7B on a domain task","links":[["Unsloth","https://github.com/unslothai/unsloth"]]},{"kind":"build","text":"Write up tradeoffs: fine-tuned vs GPT-4 few-shot \u2014 accuracy, latency, cost","links":[]}]}],"deliverable":"Public blog post \u2014 <b>\"How I built and evaluated a multi-agent diagnostic system\"</b>. <em>Your single highest-leverage artifact for FDE interviews.</em>","quiz_intro":"Tests the eval mindset (Hamel's playbook), MCP/DSPy understanding, and fine-tune-vs-prompt judgment.","quiz":[{"q":"You inherit an AI feature with no evals. PM wants to ship a new prompt. First move?","options":["Write evals before touching anything","Ship \u2014 it's tested locally","Look at 50 production traces, categorize what's actually failing","Add LangSmith and call it done"],"correct":2,"explain":"<b>Error analysis before evals.</b> Hamel's playbook. Evals tell you if known problems are fixed; you have to know the problems first. Look at real traces, categorize, then write evals targeting top failure modes."},{"q":"When should you NOT use LLM-as-judge?","options":["Never \u2014 they're unreliable","For tasks the judge LLM itself can't do reliably (math, logic, factual recall)","On weekends","Always \u2014 assertions are better"],"correct":1,"explain":"Don't ask GPT-4 to judge whether another GPT-4 did math correctly. <b>Always calibrate judges against human labels.</b> Replace LLM judges with code assertions where possible."},{"q":"PM wants \"100% accuracy.\" Right response?","options":["\"Yes, we'll get there\"","\"Define the operating point: acceptable false-positive rate? cost of a miss? escalation path?\"","\"Switch to GPT-5\"","\"Fine-tune the model\""],"correct":1,"explain":"100% is a wish, not a number. <b>FDEs translate vague targets into operating points</b> with cost/value tradeoffs."},{"q":"Why does MCP matter for FDE work?","options":["Faster LLM","Standardizes how AI clients connect to data sources + tools \u2014 your customer integrations become portable","New fine-tuning method","Replaces RAG"],"correct":1,"explain":"<b>MCP turns custom customer integrations into a standard protocol.</b> Any MCP-compatible client (Claude, Cursor, Cline) can use them. Your work becomes reusable across the entire AI tool ecosystem."},{"q":"When does fine-tuning beat prompting?","options":["Always \u2014 fine-tuned is more accurate","Narrow, repetitive task + labeled examples + latency/cost matter","When you have lots of compute","When customer asks"],"correct":1,"explain":"Fine-tuning a 3\u20137B model can be 10x cheaper and faster than GPT-4 for narrow tasks. But you need <b>data, eval rigor, and a stable task definition</b>."},{"q":"DSPy's core value:","options":["Faster than LangChain","Lets you write WHAT you want \u2014 framework optimizes HOW (prompts, few-shot examples)","It's an LLM","Replaces RAG"],"correct":1,"explain":"DSPy treats prompts as <b>parameters to optimize</b>, not strings to hand-tune. For pipelines with multiple LLM calls, this often beats manual prompt engineering."}],"assignments":[{"title":"Error analysis exercise","desc":"Pick any public AI tool (Perplexity, Cursor, ChatGPT search). Run 30 representative queries. <strong>Categorize failures into 3\u20135 buckets.</strong> Write a 1-pager: top failure modes + how you'd fix each."},{"title":"Calibrated eval harness","desc":"For Diagnostic Agent v2: 50+ labeled cases, mix of reference-based + LLM-as-judge with human-calibrated agreement scores. Show how a single prompt change moves the dial."},{"title":"Fine-tuning case study","desc":"Pick a narrow task. Compare <strong>GPT-4 zero-shot vs few-shot vs QLoRA-tuned Llama 3.2 3B</strong>. Report accuracy, p95 latency, cost per 1000 calls. Defend the winner."}],"projects":[{"title":"Eval Studio","desc":"Public tool: paste an LLM API call + expected behavior. It suggests an eval (assertions + calibrated LLM-judge). Bonus: generates synthetic adversarial inputs. Deploy on Vercel.","why":"<b>What it proves:</b> evals are your superpower \u2014 the rarest FDE skill in 2026."},{"title":"MCP Server for migrations","desc":"Sanitized version of your Whatfix migration toolkit. Wraps \"list workflows\", \"fetch failures\", \"compare to patterns\" as MCP tools. Any Claude/Cursor user can attach it.","why":"<b>What it proves:</b> you ship on the protocol defining 2026. Plus your domain is uniquely yours."}]},{"id":"p3","num":"Phase 03","title":"MLOps & Deployment","theme":"Stop being a \"Python notebook engineer.\" Ship to production properly.","weeks":[{"n":9,"title":"Docker & containerization","tasks":[{"kind":"course","text":"KodeKloud \u2014 Docker for the Absolute Beginner","links":[["KodeKloud","https://kodekloud.com/courses/docker-for-the-absolute-beginner/"]]},{"kind":"read","text":"Docker official getting-started","links":[["Docs","https://docs.docker.com/get-started/"]]},{"kind":"build","text":"Containerize your agent. Multi-stage, distroless base, <500MB.","links":[]}]},{"n":10,"title":"Kubernetes + serverless AI","tasks":[{"kind":"course","text":"KodeKloud \u2014 Kubernetes for the Absolute Beginner","links":[["KodeKloud","https://kodekloud.com/courses/kubernetes-for-the-absolute-beginners-hands-on/"]]},{"kind":"do","text":"Deploy on kind cluster locally","links":[]},{"kind":"do","text":"Try Modal Labs OR Replicate for serverless GPU","links":[["Modal","https://modal.com/"],["Replicate","https://replicate.com/"]]},{"kind":"build","text":"Document tradeoffs: k8s vs serverless for your agent","links":[]}]},{"n":11,"title":"CI/CD + cost engineering","tasks":[{"kind":"read","text":"ThoughtWorks \u2014 Continuous Delivery for ML","links":[["Read","https://martinfowler.com/articles/cd4ml.html"]]},{"kind":"build","text":"GitHub Actions: eval suite on every PR, block merges if pass rate drops","links":[]},{"kind":"build","text":"Token-cost dashboard. Practice: \"how would you cut cost 80%?\"","links":[]}]}],"deliverable":"Your agent: <b>containerized, deployable, monitored, evaluated, cost-instrumented</b>. <em>This is what a real FDE ships.</em>","quiz_intro":"Tests deployment judgment, cost-engineering ordering, and observability instincts.","quiz":[{"q":"Agent costs $0.40/call. Customer wants $0.05. Order of attack?","options":["Switch to smaller model first","Cache identical queries first","Reduce retrieval context first","Cache \u2192 route to smaller model \u2192 reduce context \u2192 model swap"],"correct":3,"explain":"<b>Order by impact vs risk.</b> Cache hits cost zero, near-zero risk. Routing easy queries to cheap models is next. Context reduction. Model swap last \u2014 it requires re-running evals."},{"q":"When does k8s beat serverless (Modal/Replicate) for an AI agent?","options":["Always \u2014 k8s is more flexible","Never \u2014 serverless wins","Predictable sustained load + platform team OR strict data residency","When customer asks"],"correct":2,"explain":"Serverless wins on cold-start tolerance, ops simplicity, scale-to-zero. <b>K8s wins for sustained load, data control, complex orchestration.</b> Default serverless for small teams."},{"q":"Eval suite passes locally but fails in CI. Likely cause?","options":["Model changed","Non-determinism without seeding / temperature=0, or flaky test data","Slow internet","GitHub Actions broken"],"correct":1,"explain":"<b>LLM evals are non-deterministic by default.</b> Use temperature=0, fix seeds. For unavoidable variance, use statistical thresholds \u2014 \"pass if score > X across N runs\"."},{"q":"Customer reports latency spikes. First look?","options":["LLM provider status page","End-to-end traces: which step is slow \u2014 retrieval, LLM, post-processing, downstream API?","Customer's network","Restart everything"],"correct":1,"explain":"<b>Observability before blame.</b> Without traces you're guessing. The cause is often the customer's own downstream system \u2014 but you need data to show it."},{"q":"Strongest argument for containerizing your agent?","options":["Containers are faster","Reproducibility \u2014 identical image runs in dev, staging, prod, customer env","Less memory","Customers prefer it"],"correct":1,"explain":"Especially for FDE work: when you deploy into customer environments, <b>you can't trust their Python versions, OS, or dependencies.</b> Containers solve \"works on my machine\" \u2014 the FDE's daily problem."}],"assignments":[{"title":"Cost audit","desc":"For Diagnostic Agent v2: instrument cost per call (tokens, vector queries, downstream APIs). Identify the 3 most expensive paths. <strong>Implement ONE optimization, show before/after.</strong>"},{"title":"Containerization with discipline","desc":"Multi-stage Dockerfile, distroless base, <500MB final size. <strong>Trivy scan, zero high CVEs.</strong> Write up the choices in a README."},{"title":"Eval-gating CI/CD pipeline","desc":"GitHub Actions runs eval suite on every PR, posts results as PR comment, blocks merge if pass rate drops >2%. <strong>This single artifact distinguishes FDE candidates.</strong>"}],"projects":[{"title":"Production-Ready Agent v2.5","desc":"Same agent: Dockerized, on Modal + Kubernetes (kind), CI/CD on every PR, OpenTelemetry traces in Grafana free tier, public cost dashboard.","why":"<b>What it proves:</b> you ship production AI, not demos."},{"title":"LLM Cost Calculator","desc":"Public tool: input your agent's structure (steps, models, vector queries). Estimates per-1000-calls cost across providers. Portfolio piece + lead-generator.","why":"<b>What it proves:</b> you understand the economics of AI at the level customers care about."}]},{"id":"p4","num":"Phase 04","title":"Stack Expansion & System Design","theme":"Round out the polyglot stack. Learn to think in systems.","weeks":[{"n":12,"title":"TypeScript \u2014 the second FDE language","tasks":[{"kind":"course","text":"Matt Pocock \u2014 Beginner's TypeScript (free)","links":[["Tutorial","https://www.totaltypescript.com/tutorials/beginners-typescript"]]},{"kind":"read","text":"Vercel AI SDK docs","links":[["AI SDK","https://sdk.vercel.ai/docs"]]},{"kind":"build","text":"Port your agent's API layer to TypeScript + Vercel AI SDK","links":[]}]},{"n":13,"title":"AI system design","tasks":[{"kind":"read","text":"Chip Huyen, Designing ML Systems \u2014 Ch. 4, 6, 7, 8","links":[]},{"kind":"read","text":"Chip Huyen, AI Engineering \u2014 Ch. 6\u201310","links":[]},{"kind":"build","text":"Write 5 system-design 1-pagers (see assignment for prompts)","links":[]}]},{"n":14,"title":"Domain depth \u2014 pick ONE","tasks":[{"kind":"do","text":"A: Enterprise SaaS / DAP \u2014 Salesforce Agentforce certification?","links":[["Trailhead","https://trailhead.salesforce.com/credentials/agentforce-specialist"]]},{"kind":"do","text":"B: BFSI AI \u2014 your TCS background is a moat at Zamp.ai","links":[["Zamp","https://zamp.ai/"]]},{"kind":"do","text":"C: AI infra \u2014 LangChain, Pinecone, Modal","links":[]},{"kind":"build","text":"One polished public post in your chosen vertical","links":[]}]}],"deliverable":"<b>5 system-design 1-pagers + 1 public post</b> in your vertical. <em>You can now whiteboard FDE interviews.</em>","quiz_intro":"Tests system-design judgment, tenant isolation, and the vertical-depth question.","quiz":[{"q":"LLM gateway for 5 customer tenants with different data isolation. Most important EARLY choice?","options":["Which LLM provider","Tenant isolation model: separate namespaces vs indexes vs physical infra","Caching strategy","Logging format"],"correct":1,"explain":"<b>Tenant isolation is brutal to retrofit.</b> Get it wrong \u2192 security incident on day 1. Lock this in before any code."},{"q":"Customer: \"All AI must run on OUR infra for compliance.\" Design chain?","options":["Use OpenAI behind a proxy","Self-hosted open model \u2192 quantization \u2192 vLLM/TGI \u2192 rigorous eval vs original","Refuse the requirement","Azure OpenAI"],"correct":1,"explain":"Self-hosting means giving up GPT-4 quality. Validate: which open model is good enough? Quantize for cost. Serve with vLLM/TGI. <b>Re-run evals \u2014 never assume parity.</b>"},{"q":"Why Vercel AI SDK matters for FDE prototypes?","options":["Fastest framework","Standardizes streaming + tool calls + UI \u2014 prototype a demo in React + TS in hours","It's free","Includes a free LLM"],"correct":1,"explain":"FDE work demands working demos for stakeholders, fast. <b>Vercel AI SDK + Next.js is the shortest path to \"click here.\"</b> Backend Python alone doesn't sell."},{"q":"CTO reads your design doc, asks \"what could go wrong?\" Best response?","options":["\"Nothing \u2014 we tested it\"","List of failure modes + mitigations: degradation, drift, cost spikes, prompt injection, edge-case hallucinations","\"We'll iterate later\"","\"We have evals\""],"correct":1,"explain":"<b>Senior FDE thinking is anticipatory.</b> Anyone can ship something that works in dev. The hire-worthy candidate has enumerated failure modes and mitigations."},{"q":"Which vertical gives you the most leverage at Zamp.ai?","options":["Computer vision","BFSI / financial operations (your TCS work)","Game development","Pure ML research"],"correct":1,"explain":"Zamp.ai targets Fortune 500 finance/ops. <b>Your TCS BFSI background is a moat.</b> Vertical fluency is rarer than technical depth for FDE roles."}],"assignments":[{"title":"Five system-design 1-pagers","desc":"(1) Tier-1 support agent for 50M-user SaaS (2) RAG over 10TB legal docs (3) Eval system for SQL-writing LLM (4) Multi-tenant LLM gateway with cost attribution (5) Migration of 500 customer integrations \u2014 <strong>your Whatfix story, write it up.</strong>"},{"title":"TypeScript port + comparison","desc":"Port one project's API layer to TypeScript + Vercel AI SDK. Deploy. Write 500 words: <strong>\"what I'd do differently in TS vs Python for AI products\"</strong>."},{"title":"Vertical deep-dive post","desc":"Pick SaaS/BFSI/AI-infra. Write one <strong>polished public post</strong> that demonstrates domain fluency a generalist engineer wouldn't have."}],"projects":[{"title":"Migration toolkit (OSS)","desc":"Inspired by your Whatfix migration work. Audits two competing automation platforms, generates feature parity matrix, surfaces compatibility gaps, recommends migration sequence.","why":"<b>What it proves:</b> uniquely yours. No one else can build this. Maximum interview leverage."},{"title":"TypeScript AI demo on Vercel","desc":"Full-stack: Next.js + AI SDK + your model. Clean UI. Public URL. Could be a chatbot, agent UI, or eval dashboard.","why":"<b>What it proves:</b> you ship customer-facing demos, not just backends."}]},{"id":"p5","num":"Phase 05","title":"Portfolio & Interview Prep","theme":"Convert four months of work into offers.","weeks":[{"n":15,"title":"Portfolio polish","tasks":[{"kind":"do","text":"Pin top 3 GitHub repos. Each: README, architecture diagram, eval table, demo GIF","links":[]},{"kind":"do","text":"Resume rewrite. Move LLM agent work to top. Drop apologetic TCS framing.","links":[]},{"kind":"do","text":"LinkedIn Featured: blog post, GitHub, pinned \"looking for\" post","links":[]},{"kind":"build","text":"Apply to give a 15-min talk at a Bangalore meetup","links":[]}]},{"n":16,"title":"Interview prep + applications","tasks":[{"kind":"read","text":"FDE.academy interview guide + Palantir FDE videos","links":[["FDE Academy","https://fde.academy/blog/"]]},{"kind":"do","text":"8 STAR stories: \u22653 from Whatfix ($1.2M save, WalkMe migration, diagnostic agent)","links":[]},{"kind":"do","text":"Practice 10 system-design prompts + live-code an agent in 45 min","links":[]},{"kind":"do","text":"Defend every choice: \"Why GPT-4 not Claude?\" \"Why not fine-tune?\"","links":[]},{"kind":"read","text":"Patrick McKenzie \u2014 Salary Negotiation","links":[["Read","https://www.kalzumeus.com/2012/01/23/salary-negotiation/"]]}]}],"deliverable":"<b>3 polished public artifacts + sharpened resume + interview-ready stories.</b> <em>Start applying at Week 8 \u2014 finish closing at Week 16+.</em>","quiz_intro":"Tests interview-craft, story framing, and negotiation strategy. The moves that separate \"interviews\" from \"offers.\"","quiz":[{"q":"Interviewer asks about a project you led. STAR is fine but what makes FDE answers STRONGER?","options":["More technical jargon","Lead with customer outcome \u2192 technical decisions \u2192 team dynamics","Spend most time on technical details","Focus on framework used"],"correct":1,"explain":"FDE = business + technical. <b>Lead with business outcome</b> (\"saved $1.2M in retention\"). Then unpack technical depth on follow-up. Most engineers do this backwards."},{"q":"Mid-interview: \"Why GPT-4 instead of Claude?\" Worst answer?","options":["\"I tested both, chose GPT-4 for [specific reasons X, Y, Z]\"","\"We had OpenAI credits\"","\"GPT-4 is just better\"","\"The customer asked for it\""],"correct":2,"explain":"<b>\"Just better\" signals you didn't evaluate.</b> Any specific reason \u2014 even \"infra was already wired up\" \u2014 beats vague superlatives. Show your work."},{"q":"Offer is \u20b945 LPA. You want \u20b955. Highest-leverage move?","options":["Counter immediately with \u20b965 anchoring","Have a competing offer + share the range honestly: \"market is 50\u201360 \u2014 can you reach 55?\"","Threaten to leave","Accept, renegotiate later"],"correct":1,"explain":"<b>Competing offers are the strongest leverage</b> (per Patrick McKenzie). Honest, specific, with a path forward beats anchoring games."},{"q":"30 applications, 2 interviews. The bottleneck is probably:","options":["Resume keywords","Portfolio depth \u2014 FDE recruiters scan GitHub, blog, demos BEFORE resume","Your education","Years of experience"],"correct":1,"explain":"At 3 YOE you can't win on years. <b>Public artifacts (demos, blog posts, talks) are the asymmetric edge.</b> One viral blog post > ten polished bullets."},{"q":"\"What would you do in your first 90 days?\" Strongest FDE framing?","options":["\"Listen, learn, then act\"","\"30d embedded with one customer \u2192 30d building v1 with their team \u2192 30d documenting playbook so it scales\"","\"Read all documentation\"","\"Meet everyone\""],"correct":1,"explain":"Specific, customer-anchored, ends with a <b>reusable artifact</b>. The FDE playbook in one sentence: embed \u2192 solve \u2192 systematize."}],"assignments":[{"title":"Two resume versions","desc":"Version A: India FDE roles (\u20b950\u201360 LPA). Version B: global remote roles ($130\u2013180K base). <strong>Same story, different framing</strong> for different audiences."},{"title":"Mock interview cycle","desc":"Run <strong>3 mock FDE interviews</strong> (peer / mentor / Claude). Record. Self-critique. Identify your 3 weakest stories. Rebuild them."},{"title":"Application strategy doc","desc":"Target 30 companies (15 India, 15 global from the lists above). For each: role link, why-fit, referrer if any, status. <strong>Maintain weekly \u2014 this is your CRM.</strong>"}],"projects":[{"title":"Flagship technical blog post","desc":"\"How I built a multi-agent diagnostic system that cut customer debug time 80%.\" Personal site \u2192 cross-post HN, Twitter, LinkedIn.","why":"<b>What it proves:</b> the single highest-ROI artifact in the 16 weeks. One viral post resets your recruiter inbound forever."},{"title":"Bangalore meetup talk (15 min)","desc":"Same topic, live audience. Slides + recording. Add to portfolio.","why":"<b>What it proves:</b> you can present to a room. FDE work involves customer presentations weekly. Rehearses the muscle."}]}]};
+
+const Storage = {
+  PROGRESS_KEY: 'fde_v2_progress',
+  QUIZ_KEY: 'fde_v2_quiz',
+  PROJECT_KEY: 'fde_v2_projects',
+  ASSIGNMENT_KEY: 'fde_v2_assignments',
+  LAST_VISIT: 'fde_v2_last_visit',
+  async get(k){try{if(typeof window.storage!=='undefined'&&window.storage.get){const r=await window.storage.get(k);return r?r.value:null}return localStorage.getItem(k)}catch(e){return null}},
+  async set(k,v){try{if(typeof window.storage!=='undefined'&&window.storage.set){await window.storage.set(k,v)}else{localStorage.setItem(k,v)}}catch(e){}},
+  async delete(k){try{if(typeof window.storage!=='undefined'&&window.storage.delete){await window.storage.delete(k)}else{localStorage.removeItem(k)}}catch(e){}}
+};
+
+let completed=new Set(), quizAnswers={}, completedProjects=new Set(), completedAssignments=new Set();
+let totalTasks=0, totalQuiz=0, totalProjects=0, totalAssignments=0;
+
+function renderCompanies(){
+  document.getElementById('co-india').innerHTML=DATA.companies_india.map(c=>`<div class="co"><div class="co-tag">${c.tag}</div><div class="co-name">${c.name}</div><div class="co-note">${c.note}</div><a href="${c.url}" target="_blank" rel="noopener">careers →</a></div>`).join('');
+  document.getElementById('co-global').innerHTML=DATA.companies_global.map(c=>`<div class="co"><div class="co-tag">${c.tag}</div><div class="co-name">${c.name}</div><div class="co-note">${c.note}</div><a href="${c.url}" target="_blank" rel="noopener">careers →</a></div>`).join('');
+  document.querySelectorAll('.co-tab').forEach(btn=>btn.addEventListener('click',()=>{
+    document.querySelectorAll('.co-tab').forEach(b=>b.classList.remove('active'));
+    document.querySelectorAll('.co-panel').forEach(p=>p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('co-'+btn.dataset.tab).classList.add('active');
+  }));
+}
+
+function renderGaps(){
+  document.getElementById('gaps').innerHTML=DATA.gaps.map(([n,t])=>`<div class="gap"><div class="gap-num">№ ${n}</div><div class="gap-text">${t}</div></div>`).join('');
+}
+
+function renderNav(){
+  document.getElementById('phase-nav').innerHTML=DATA.phases.map(p=>`<a href="#${p.id}" id="nav-${p.id}"><span class="phase-dot"></span>${p.num} · ${p.title}</a>`).join('');
+}
+
+function renderPhases(){
+  document.getElementById('phases').innerHTML=DATA.phases.map(p=>{
+    const weeksHtml=p.weeks.map(w=>{
+      const tasksHtml=w.tasks.map((t,i)=>{
+        const tid=`${p.id}w${w.n}t${i}`; totalTasks++;
+        const linksHtml=(t.links&&t.links.length)?`<div class="task-links">${t.links.map(([l,u])=>`<a class="task-link" href="${u}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${l}</a>`).join('')}</div>`:'';
+        return `<li class="task" data-id="${tid}"><div class="checkbox"></div><div class="task-content"><span class="task-kind ${t.kind}">${t.kind}</span><span class="task-text">${t.text}</span>${linksHtml}</div></li>`;
+      }).join('');
+      return `<div class="week" id="${p.id}w${w.n}"><div class="week-meta"><div class="week-num">Week<b>${String(w.n).padStart(2,'0')}</b></div></div><div><h3 class="week-title">${w.title}</h3><ul class="tasks">${tasksHtml}</ul></div></div>`;
+    }).join('');
+
+    const qHtml=p.quiz.map((q,qi)=>{
+      const qid=`${p.id}_q${qi}`; totalQuiz++;
+      const optsHtml=q.options.map((o,oi)=>`<button class="qa-opt" data-qid="${qid}" data-correct="${q.correct}" data-pick="${oi}"><span class="qa-opt-letter">${String.fromCharCode(65+oi)}</span><span>${o}</span></button>`).join('');
+      return `<div class="qa"><div class="qa-q"><span class="qnum">Q${qi+1}</span>${q.q}</div><div class="qa-options">${optsHtml}</div><div class="qa-explain" id="ex-${qid}"><b>Why:</b> ${q.explain}</div></div>`;
+    }).join('');
+
+    const asHtml=p.assignments.map((a,ai)=>{
+      const aid=`${p.id}_as${ai}`; totalAssignments++;
+      return `<div class="as-card" data-aid="${aid}"><div class="checkbox"></div><div><div class="as-tag">Assignment ${ai+1} / ${p.assignments.length}</div><div class="as-title">${a.title}</div><div class="as-desc">${a.desc}</div></div></div>`;
+    }).join('');
+
+    const pjHtml=p.projects.map((pj,pi)=>{
+      const pid=`${p.id}_pj${pi}`; totalProjects++;
+      return `<div class="pj-card" data-pid="${pid}"><div class="pj-check"></div><div class="pj-tag">Project ${pi+1}</div><div class="pj-title">${pj.title}</div><div class="pj-desc">${pj.desc}</div><div class="pj-why">${pj.why}</div></div>`;
+    }).join('');
+
+    return `<section class="phase" id="${p.id}">
+      <div class="phase-head">
+        <div class="phase-num">${p.num} · Weeks ${p.weeks[0].n}–${p.weeks[p.weeks.length-1].n}</div>
+        <h2 class="phase-title">${p.title}</h2>
+        <p class="phase-theme">${p.theme}</p>
+        <div class="phase-stats" id="stats-${p.id}"></div>
+      </div>
+      ${weeksHtml}
+      <div class="deliverable"><span class="label">End of Phase Deliverable</span><p class="deliverable-text">${p.deliverable}</p></div>
+      <div class="phase-end">
+        <div class="phase-end-header">Checkpoint<em> — quiz, assignments, projects.</em></div>
+        <div class="phase-end-sub">Complete all three to truly finish this phase</div>
+        <div class="quiz" id="quiz-${p.id}">
+          <div class="quiz-title"><h4>Quiz · ${p.quiz.length} questions</h4><div class="quiz-score" id="qs-${p.id}">0 / ${p.quiz.length} correct</div></div>
+          <div class="quiz-intro">${p.quiz_intro}</div>
+          <div class="qa-list">${qHtml}</div>
+          <button class="quiz-reset" data-phase="${p.id}">Reset this quiz</button>
+        </div>
+        <div class="assignments">${asHtml}</div>
+        <div class="projects-grid">${pjHtml}</div>
+      </div>
+    </section>`;
+  }).join('');
+}
+
+function bindAll(){
+  document.querySelectorAll('.task').forEach(el=>el.addEventListener('click',async()=>{
+    const id=el.dataset.id;
+    if(completed.has(id)){completed.delete(id);el.classList.remove('done')}else{completed.add(id);el.classList.add('done')}
+    await Storage.set(Storage.PROGRESS_KEY,JSON.stringify([...completed]));
+    updateStats();
+  }));
+  document.querySelectorAll('.qa-opt').forEach(btn=>btn.addEventListener('click',async()=>{
+    const qid=btn.dataset.qid, correct=parseInt(btn.dataset.correct), pick=parseInt(btn.dataset.pick);
+    if(quizAnswers[qid]!==undefined&&quizAnswers[qid]===correct)return;
+    const parent=btn.closest('.qa-options'), ex=document.getElementById('ex-'+qid);
+    if(pick===correct){btn.classList.add('correct');parent.querySelectorAll('.qa-opt').forEach(b=>b.disabled=true);quizAnswers[qid]=pick}
+    else{btn.classList.add('wrong');btn.disabled=true}
+    ex.classList.add('show');
+    await Storage.set(Storage.QUIZ_KEY,JSON.stringify(quizAnswers));
+    updateStats();
+  }));
+  document.querySelectorAll('.quiz-reset').forEach(btn=>btn.addEventListener('click',async()=>{
+    const phaseId=btn.dataset.phase;
+    Object.keys(quizAnswers).forEach(k=>{if(k.startsWith(phaseId+'_q'))delete quizAnswers[k]});
+    await Storage.set(Storage.QUIZ_KEY,JSON.stringify(quizAnswers));
+    document.querySelectorAll(`#quiz-${phaseId} .qa-opt`).forEach(b=>{b.classList.remove('correct','wrong');b.disabled=false});
+    document.querySelectorAll(`#quiz-${phaseId} .qa-explain`).forEach(e=>e.classList.remove('show'));
+    updateStats();
+  }));
+  document.querySelectorAll('.as-card').forEach(el=>el.addEventListener('click',async()=>{
+    const id=el.dataset.aid;
+    if(completedAssignments.has(id)){completedAssignments.delete(id);el.classList.remove('done')}else{completedAssignments.add(id);el.classList.add('done')}
+    await Storage.set(Storage.ASSIGNMENT_KEY,JSON.stringify([...completedAssignments]));
+    updateStats();
+  }));
+  document.querySelectorAll('.pj-card').forEach(el=>el.addEventListener('click',async()=>{
+    const id=el.dataset.pid;
+    if(completedProjects.has(id)){completedProjects.delete(id);el.classList.remove('done')}else{completedProjects.add(id);el.classList.add('done')}
+    await Storage.set(Storage.PROJECT_KEY,JSON.stringify([...completedProjects]));
+    updateStats();
+  }));
+}
+
+function updateStats(){
+  const tDone=completed.size, qDone=Object.keys(quizAnswers).length, pDone=completedProjects.size, aDone=completedAssignments.size;
+  const totalItems=totalTasks+totalQuiz+totalProjects+totalAssignments;
+  const doneItems=tDone+qDone+pDone+aDone;
+  const pct=totalItems>0?Math.round((doneItems/totalItems)*100):0;
+  document.getElementById('done-count').innerHTML=`${tDone}<span class="of">/${totalTasks}</span>`;
+  document.getElementById('quiz-count').innerHTML=`${qDone}<span class="of">/${totalQuiz}</span>`;
+  document.getElementById('proj-count').innerHTML=`${pDone}<span class="of">/${totalProjects}</span>`;
+  document.getElementById('pct').innerHTML=`${pct}<span class="of">%</span>`;
+  document.getElementById('bar').style.transform=`scaleX(${doneItems/Math.max(totalItems,1)})`;
+  DATA.phases.forEach(p=>{
+    let td=0,tt=0; p.weeks.forEach(w=>w.tasks.forEach((_,i)=>{const tid=`${p.id}w${w.n}t${i}`;tt++;if(completed.has(tid))td++}));
+    let qd=0,qt=p.quiz.length; for(let i=0;i<qt;i++)if(quizAnswers[`${p.id}_q${i}`]!==undefined)qd++;
+    let ad=0,at=p.assignments.length; for(let i=0;i<at;i++)if(completedAssignments.has(`${p.id}_as${i}`))ad++;
+    let pd=0,pt=p.projects.length; for(let i=0;i<pt;i++)if(completedProjects.has(`${p.id}_pj${i}`))pd++;
+    const stEl=document.getElementById(`stats-${p.id}`);
+    if(stEl)stEl.innerHTML=`Tasks <b>${td}</b>/${tt} &nbsp;·&nbsp; Quiz <b>${qd}</b>/${qt} &nbsp;·&nbsp; Assignments <b>${ad}</b>/${at} &nbsp;·&nbsp; Projects <b>${pd}</b>/${pt}`;
+    const qsEl=document.getElementById(`qs-${p.id}`);
+    if(qsEl)qsEl.innerHTML=`<b>${qd}</b> / ${qt} correct`;
+    const navEl=document.getElementById(`nav-${p.id}`);
+    if(navEl)navEl.classList.toggle('complete', td===tt&&qd===qt&&ad===at&&pd===pt);
+  });
+}
+
+function bindScrollSpy(){
+  const sections=DATA.phases.map(p=>document.getElementById(p.id));
+  const navLinks=DATA.phases.map(p=>document.getElementById(`nav-${p.id}`));
+  function update(){const y=window.scrollY+120; let active=-1; sections.forEach((s,i)=>{if(s&&s.offsetTop<=y)active=i}); navLinks.forEach((a,i)=>a&&a.classList.toggle('active',i===active))}
+  window.addEventListener('scroll',update,{passive:true}); update();
+}
+
+async function exportProgress(){
+  const data={exported:new Date().toISOString(),tasks_done:[...completed],quiz_correct:quizAnswers,assignments_done:[...completedAssignments],projects_done:[...completedProjects]};
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=`fde-progress-${new Date().toISOString().slice(0,10)}.json`; a.click(); URL.revokeObjectURL(a.href);
+}
+
+async function resetProgress(){
+  if(!confirm('Reset ALL progress (tasks, quiz, assignments, projects)? This cannot be undone.'))return;
+  completed=new Set(); quizAnswers={}; completedProjects=new Set(); completedAssignments=new Set();
+  await Storage.delete(Storage.PROGRESS_KEY); await Storage.delete(Storage.QUIZ_KEY); await Storage.delete(Storage.PROJECT_KEY); await Storage.delete(Storage.ASSIGNMENT_KEY);
+  document.querySelectorAll('.task,.as-card,.pj-card').forEach(el=>el.classList.remove('done'));
+  document.querySelectorAll('.qa-opt').forEach(b=>{b.classList.remove('correct','wrong');b.disabled=false});
+  document.querySelectorAll('.qa-explain').forEach(e=>e.classList.remove('show'));
+  updateStats();
+}
+
+(async function(){
+  renderCompanies(); renderGaps(); renderPhases(); renderNav();
+  const t=await Storage.get(Storage.PROGRESS_KEY);
+  if(t){try{completed=new Set(JSON.parse(t));completed.forEach(id=>{const el=document.querySelector(`.task[data-id="${id}"]`);if(el)el.classList.add('done')})}catch(e){}}
+  const q=await Storage.get(Storage.QUIZ_KEY);
+  if(q){try{quizAnswers=JSON.parse(q);Object.entries(quizAnswers).forEach(([qid,pick])=>{const btn=document.querySelector(`.qa-opt[data-qid="${qid}"][data-pick="${pick}"]`);if(btn){btn.classList.add('correct');document.querySelectorAll(`.qa-opt[data-qid="${qid}"]`).forEach(b=>b.disabled=true);const ex=document.getElementById('ex-'+qid);if(ex)ex.classList.add('show')}})}catch(e){}}
+  const a=await Storage.get(Storage.ASSIGNMENT_KEY);
+  if(a){try{completedAssignments=new Set(JSON.parse(a));completedAssignments.forEach(id=>{const el=document.querySelector(`.as-card[data-aid="${id}"]`);if(el)el.classList.add('done')})}catch(e){}}
+  const pj=await Storage.get(Storage.PROJECT_KEY);
+  if(pj){try{completedProjects=new Set(JSON.parse(pj));completedProjects.forEach(id=>{const el=document.querySelector(`.pj-card[data-pid="${id}"]`);if(el)el.classList.add('done')})}catch(e){}}
+  const last=await Storage.get(Storage.LAST_VISIT);
+  document.getElementById('last-visit').textContent=last?new Date(last).toLocaleDateString('en-IN',{day:'numeric',month:'short'}):'today';
+  await Storage.set(Storage.LAST_VISIT,new Date().toISOString());
+  bindAll(); bindScrollSpy(); updateStats();
+})();
+</script>
+</body>
+</html>
